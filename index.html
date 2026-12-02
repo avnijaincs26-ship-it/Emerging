@@ -1,0 +1,414 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cricket World - Home</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f4f7f5;
+    color: #222;
+}
+
+/* Navigation */
+header {
+    background: #063b2b;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #f8d347;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f8d347;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 420px;
+    background: linear-gradient(
+        rgba(0, 35, 22, 0.65),
+        rgba(0, 35, 22, 0.65)
+    ),
+    url("https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=1600")
+    center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #f8d347;
+    color: #063b2b;
+    padding: 13px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+/* Common Sections */
+section {
+    padding: 55px 8%;
+}
+
+.section-title {
+    text-align: center;
+    color: #063b2b;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+/* Scoreboard */
+.score-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.score-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    width: 300px;
+    box-shadow: 0 4px 15px #0001;
+}
+
+.score-card h3 {
+    color: #08734e;
+    margin-bottom: 15px;
+}
+
+.score {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 12px;
+}
+
+.score-card p {
+    margin: 8px;
+}
+
+.status {
+    color: #e08b00;
+    font-weight: bold;
+}
+
+/* Matches */
+.matches {
+    background: #e6f0eb;
+}
+
+.match-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.match-card {
+    background: white;
+    width: 280px;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 12px #0001;
+}
+
+.match-card h3 {
+    color: #08734e;
+    margin-bottom: 15px;
+}
+
+.match-card p {
+    margin: 10px;
+}
+
+/* Teams */
+.team-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.team {
+    background: #063b2b;
+    color: white;
+    width: 180px;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.team span {
+    display: block;
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+/* Players */
+.player-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.player {
+    background: white;
+    padding: 25px;
+    width: 220px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #0001;
+}
+
+.player h3 {
+    color: #08734e;
+    margin: 10px;
+}
+
+.player-icon {
+    font-size: 55px;
+}
+
+/* Footer */
+footer {
+    background: #063b2b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    margin: 8px;
+}
+
+/* Mobile */
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<header>
+    <div class="logo">🏏 CRICKET WORLD</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#scores">Scores</a>
+        <a href="#matches">Matches</a>
+        <a href="#teams">Teams</a>
+        <a href="#players">Players</a>
+    </nav>
+</header>
+
+<!-- Home -->
+<div class="hero" id="home">
+    <h1>WELCOME TO CRICKET WORLD</h1>
+    <p>One Game. Millions of Emotions. One Passion!</p>
+    <a href="#scores" class="btn">Explore Cricket</a>
+</div>
+
+<!-- Scoreboard -->
+<section id="scores">
+    <h2 class="section-title">🏆 Cricket Scoreboard</h2>
+
+    <div class="score-container">
+
+        <div class="score-card">
+            <h3>🇮🇳 INDIA</h3>
+            <div class="score">185/4</div>
+            <p>Overs: 20.0</p>
+            <p>Against Australia</p>
+            <p class="status">Sample Score</p>
+        </div>
+
+        <div class="score-card">
+            <h3>🇦🇺 AUSTRALIA</h3>
+            <div class="score">178/8</div>
+            <p>Overs: 20.0</p>
+            <p>Against India</p>
+            <p class="status">Sample Score</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Upcoming Matches -->
+<section class="matches" id="matches">
+    <h2 class="section-title">📅 Upcoming Matches</h2>
+
+    <div class="match-container">
+
+        <div class="match-card">
+            <h3>India vs England</h3>
+            <p>🏟️ Cricket Stadium</p>
+            <p>📅 15 December 2026</p>
+            <p>⏰ 7:00 PM</p>
+        </div>
+
+        <div class="match-card">
+            <h3>Australia vs Pakistan</h3>
+            <p>🏟️ International Stadium</p>
+            <p>📅 18 December 2026</p>
+            <p>⏰ 2:00 PM</p>
+        </div>
+
+        <div class="match-card">
+            <h3>India vs South Africa</h3>
+            <p>🏟️ Cricket Stadium</p>
+            <p>📅 22 December 2026</p>
+            <p>⏰ 7:00 PM</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Teams -->
+<section id="teams">
+    <h2 class="section-title">🌍 Popular Cricket Teams</h2>
+
+    <div class="team-container">
+
+        <div class="team">
+            <span>🇮🇳</span>
+            India
+        </div>
+
+        <div class="team">
+            <span>🇦🇺</span>
+            Australia
+        </div>
+
+        <div class="team">
+            <span>🏴</span>
+            England
+        </div>
+
+        <div class="team">
+            <span>🇵🇰</span>
+            Pakistan
+        </div>
+
+        <div class="team">
+            <span>🇿🇦</span>
+            South Africa
+        </div>
+
+    </div>
+</section>
+
+<!-- Players -->
+<section id="players" class="matches">
+    <h2 class="section-title">⭐ Famous Cricket Players</h2>
+
+    <div class="player-container">
+
+        <div class="player">
+            <div class="player-icon">🏏</div>
+            <h3>Virat Kohli</h3>
+            <p>India</p>
+            <p>Right Hand Batsman</p>
+        </div>
+
+        <div class="player">
+            <div class="player-icon">🏏</div>
+            <h3>Rohit Sharma</h3>
+            <p>India</p>
+            <p>Right Hand Batsman</p>
+        </div>
+
+        <div class="player">
+            <div class="player-icon">🏏</div>
+            <h3>MS Dhoni</h3>
+            <p>India</p>
+            <p>Wicketkeeper</p>
+        </div>
+
+        <div class="player">
+            <div class="player-icon">🏏</div>
+            <h3>Jasprit Bumrah</h3>
+            <p>India</p>
+            <p>Fast Bowler</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <h2>🏏 CRICKET WORLD</h2>
+    <p>Cricket is not just a game, it's an emotion!</p>
+    <p>© 2026 Cricket World | All Rights Reserved</p>
+</footer>
+
+<script>
+    console.log("Welcome to Cricket World Website!");
+</script>
+
+</body>
+</html>
